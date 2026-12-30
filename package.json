@@ -1,0 +1,30 @@
+{
+  "name": "datafortennis-cli",
+  "version": "0.1.0",
+  "description": "Check ATP and Challenger coverage, inspect tennis points and compare Data for Tennis API plans from the terminal.",
+  "license": "MIT",
+  "homepage": "https://github.com/DataForTennis/datafortennis-cli#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DataForTennis/datafortennis-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DataForTennis/datafortennis-cli/issues"
+  },
+  "keywords": ["tennis", "atp", "challenger", "datafortennis", "cli", "mcp", "parquet"],
+  "type": "commonjs",
+  "bin": { "datafortennis": "dist/cjs/cli.js" },
+  "files": ["dist/cjs/*.js", "skills/datafortennis/SKILL.md"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "pretest": "npm run build",
+    "test": "node --test",
+    "prepack": "npm run build",
+    "check:pack": "node scripts/check-pack.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "typescript": "5.9.3"
+  }
+}
