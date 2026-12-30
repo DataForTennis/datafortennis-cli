@@ -4,7 +4,23 @@ Check whether a tennis dataset fits your project before you sign up. The CLI rep
 
 ## Try it with Node.js 22 or later
 
-In a checkout of this repository, build and run the CLI locally.
+Run a single public coverage check with [datafortennis-cli on npm](https://www.npmjs.com/package/datafortennis-cli).
+
+```sh
+npx datafortennis-cli coverage --year 2025 --name Wimbledon --json
+```
+
+For regular use, install the CLI and check the connection.
+
+```sh
+npm install -g datafortennis-cli
+datafortennis doctor
+datafortennis sample --json
+```
+
+The package name is `datafortennis-cli` and the installed command is `datafortennis`. The [public sandbox](https://docs.datafortennis.com/start-here/sandbox) serves a fixed sample without consuming your API allowance.
+
+To run from a source checkout, build the executable locally.
 
 ```sh
 npm ci --ignore-scripts
